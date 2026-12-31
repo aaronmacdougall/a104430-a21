@@ -1,0 +1,11 @@
+Run 1: apgpu.cu (sha256 03247596bdc685b40fc4d88bd571d9dbbb2cb29e31b95bc55ace931e940f29ea), stage1_target 1000000
+n=21 device 0 of 3: sum=8728911071 base=0 steps=10574853449635 time=1905.2s
+n=21 device 1 of 3: sum=8882718892 base=0 steps=10620025569261 time=1814.7s
+n=21 device 2 of 3: sum=8920848076 base=0 steps=10574779293915 time=1811.7s
+total 26532478039
+
+Run 2: apgpu_low.cu (sha256 c0656f9eda7a5b3f5293d846031124756d9e78702a1b7699e4acbeb470b48721), stage1_target 700000
+n=21 device 0 of 3: sum=8775447187 base=0 steps=17023285856117 time=2601.1s
+n=21 device 1 of 3: sum=8900133448 base=0 steps=17036922428696 time=2578.3s
+n=21 device 2 of 3: sum=8856897404 base=0 steps=17017798863789 time=2654.5s
+total 26532478039
